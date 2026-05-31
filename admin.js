@@ -817,6 +817,6 @@ function initLogout() {
     document.getElementById('logoutBtn')?.addEventListener('click', (e) => {
         e.preventDefault();
         localStorage.removeItem(LOGIN_KEY);
-        window.location.href = 'loginadmin.html';
+        window.location.href = 'masjid-alkhotib.html';
     });
 }
